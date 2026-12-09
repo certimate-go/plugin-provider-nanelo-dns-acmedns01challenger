@@ -1,0 +1,6 @@
+{
+  "plugin.nanelo-dns.name": "Nanelo",
+  "plugin.nanelo-dns.description": "通过 Nanelo 完成 ACME DNS-01 验证。",
+  "plugin.nanelo-dns.access.apiKey": "API 密钥",
+  "plugin.nanelo-dns.config.httpTimeout": "HTTP 超时"
+}

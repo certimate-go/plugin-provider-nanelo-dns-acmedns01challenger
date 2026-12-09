@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "nanelo-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "labelKey": "plugin.nanelo-dns.access.apiKey",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

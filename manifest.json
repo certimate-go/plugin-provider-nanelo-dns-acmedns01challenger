@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "nanelo-dns",
+  "access_provider_type": "nanelo-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "nanelo-dns.exe",
+  "icon": "icon.svg",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.nanelo-dns.name",
+  "description": "ACME DNS-01 via Nanelo."
+}

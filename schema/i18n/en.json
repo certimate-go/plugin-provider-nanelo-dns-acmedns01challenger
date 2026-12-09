@@ -1,0 +1,6 @@
+{
+  "plugin.nanelo-dns.name": "Nanelo",
+  "plugin.nanelo-dns.description": "ACME DNS-01 via Nanelo.",
+  "plugin.nanelo-dns.access.apiKey": "API key",
+  "plugin.nanelo-dns.config.httpTimeout": "API request timeout in seconds"
+}
